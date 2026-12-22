@@ -1,0 +1,8 @@
+[
+ {"id":"poweron","title":"Start","states":[5],"demoState":1,"icon":"play.fill"},
+ {"id":"resume","title":"Resume","states":[3],"demoState":1,"icon":"play.fill"},
+ {"id":"suspend","title":"Suspend","states":[1,2],"demoState":3,"icon":"pause.fill"},
+ {"id":"powercycle","title":"Restart","states":[1,2],"demoState":1,"icon":"arrow.clockwise"},
+ {"id":"poweroff","title":"Shut down","states":[1,2],"demoState":5,"icon":"power"},
+ {"id":"forceoff","title":"Force off","states":[1,2,3,4,7],"demoState":5,"icon":"stop.fill"}
+]

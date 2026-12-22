@@ -1,0 +1,347 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0070D941EE633BD05C747FD5 /* WebLogin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89455DCF12312C1C902CFB5B /* WebLogin.swift */; };
+		07D628C7B53A4092B061996D /* ConsoleToolbar.txt in Resources */ = {isa = PBXBuildFile; fileRef = 4045B964E224E9D17AEC7649 /* ConsoleToolbar.txt */; };
+		0B1F67893640A8F0D62E68EF /* Molnheim.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E28E7815E529596B811B794 /* Molnheim.swift */; };
+		560CF2F08B4CF96F38D5FF28 /* instances.json in Resources */ = {isa = PBXBuildFile; fileRef = 05B44A82DE075DF721CDCEC6 /* instances.json */; };
+		5781C7C8C43032806D358F6E /* Client.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7C7199137757326C33EFDC9 /* Client.swift */; };
+		648687C3566F751B61B1B257 /* actions.json in Resources */ = {isa = PBXBuildFile; fileRef = 4BB22636F324231C1389124F /* actions.json */; };
+		92F0BED570DB743FDD804E5F /* states.json in Resources */ = {isa = PBXBuildFile; fileRef = 1B59FFEB224087D5727A84A3 /* states.json */; };
+		96635811BB4E8CE0B9A25F09 /* Machine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0D76BB0AF68DAF33DF00538 /* Machine.swift */; };
+		D7F4206DE6508A7E10473A0D /* Console.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63B8C160CE6AC97B7432EE6F /* Console.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		05B44A82DE075DF721CDCEC6 /* instances.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = instances.json; sourceTree = "<group>"; };
+		1B59FFEB224087D5727A84A3 /* states.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = states.json; sourceTree = "<group>"; };
+		4045B964E224E9D17AEC7649 /* ConsoleToolbar.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = ConsoleToolbar.txt; sourceTree = "<group>"; };
+		4BB22636F324231C1389124F /* actions.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = actions.json; sourceTree = "<group>"; };
+		63B8C160CE6AC97B7432EE6F /* Console.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Console.swift; sourceTree = "<group>"; };
+		7E28E7815E529596B811B794 /* Molnheim.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Molnheim.swift; sourceTree = "<group>"; };
+		89455DCF12312C1C902CFB5B /* WebLogin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebLogin.swift; sourceTree = "<group>"; };
+		A0D76BB0AF68DAF33DF00538 /* Machine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Machine.swift; sourceTree = "<group>"; };
+		B7C7199137757326C33EFDC9 /* Client.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Client.swift; sourceTree = "<group>"; };
+		F84F6397BD92C08226012AC3 /* Molnheim.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Molnheim.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		116071B915CD75737DA341EF /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				B7C7199137757326C33EFDC9 /* Client.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		5638AD0EF3B47EAD8A1CBFA0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F84F6397BD92C08226012AC3 /* Molnheim.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9D231C8F333028077E4A614C /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				4BB22636F324231C1389124F /* actions.json */,
+				05B44A82DE075DF721CDCEC6 /* instances.json */,
+				1B59FFEB224087D5727A84A3 /* states.json */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		CDF2A3A309436F71474288C9 /* ios */ = {
+			isa = PBXGroup;
+			children = (
+				63B8C160CE6AC97B7432EE6F /* Console.swift */,
+				4045B964E224E9D17AEC7649 /* ConsoleToolbar.txt */,
+				A0D76BB0AF68DAF33DF00538 /* Machine.swift */,
+				7E28E7815E529596B811B794 /* Molnheim.swift */,
+				89455DCF12312C1C902CFB5B /* WebLogin.swift */,
+			);
+			path = ios;
+			sourceTree = "<group>";
+		};
+		E62AF9BBEB68F87A9D631FD5 = {
+			isa = PBXGroup;
+			children = (
+				116071B915CD75737DA341EF /* Core */,
+				CDF2A3A309436F71474288C9 /* ios */,
+				9D231C8F333028077E4A614C /* Shared */,
+				5638AD0EF3B47EAD8A1CBFA0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A2DB58BFAF2BED00EEDFBF3F /* Molnheim */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3B9D7E9773B981214D49C20B /* Build configuration list for PBXNativeTarget "Molnheim" */;
+			buildPhases = (
+				1732A75ABA0A1939196BAB3D /* Sources */,
+				38BDF0900B1941C14EA81C44 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Molnheim;
+			packageProductDependencies = (
+			);
+			productName = Molnheim;
+			productReference = F84F6397BD92C08226012AC3 /* Molnheim.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B944B83EE98973228B3F6CE3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 85D32CCF40CC4ED8EEB26CD0 /* Build configuration list for PBXProject "Molnheim" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = E62AF9BBEB68F87A9D631FD5;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5638AD0EF3B47EAD8A1CBFA0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A2DB58BFAF2BED00EEDFBF3F /* Molnheim */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		38BDF0900B1941C14EA81C44 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				07D628C7B53A4092B061996D /* ConsoleToolbar.txt in Resources */,
+				648687C3566F751B61B1B257 /* actions.json in Resources */,
+				560CF2F08B4CF96F38D5FF28 /* instances.json in Resources */,
+				92F0BED570DB743FDD804E5F /* states.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1732A75ABA0A1939196BAB3D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5781C7C8C43032806D358F6E /* Client.swift in Sources */,
+				D7F4206DE6508A7E10473A0D /* Console.swift in Sources */,
+				96635811BB4E8CE0B9A25F09 /* Machine.swift in Sources */,
+				0B1F67893640A8F0D62E68EF /* Molnheim.swift in Sources */,
+				0070D941EE633BD05C747FD5 /* WebLogin.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		44FD547B3A589D1B6689F737 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Molnheim;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = Molnheim;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4885B5982D24309A81929561 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Connect to your WebVirtCloud server on the local network.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.kvmdeck.client;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6EC5FB98D227F2470BC8BF83 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Molnheim;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = Molnheim;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D9EE7E42FA2D243E44556FF4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Connect to your WebVirtCloud server on the local network.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.kvmdeck.client;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3B9D7E9773B981214D49C20B /* Build configuration list for PBXNativeTarget "Molnheim" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4885B5982D24309A81929561 /* Debug */,
+				D9EE7E42FA2D243E44556FF4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		85D32CCF40CC4ED8EEB26CD0 /* Build configuration list for PBXProject "Molnheim" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				44FD547B3A589D1B6689F737 /* Debug */,
+				6EC5FB98D227F2470BC8BF83 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B944B83EE98973228B3F6CE3 /* Project object */;
+}

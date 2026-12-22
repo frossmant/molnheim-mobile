@@ -1,0 +1,91 @@
+// Adapt only the known WebVirtCloud VNC page. Keep login and serial pages intact.
+(() => {
+    const install = () => {
+        const byId = id => document.getElementById(id);
+        const resize = byId('view_resize');
+        const menu = byId('view_menu');
+        const screen = byId('screen');
+        const nav = resize?.closest('nav.navbar');
+        const keys = byId('dropdownMenuLink');
+        const view = byId('viewMenuLink');
+        const list = nav?.querySelector('.navbar-nav');
+        if (!menu || !screen || !list || !keys || !view || !resize.querySelector('option[value="scale"]')
+            || !nav.querySelector('.navbar-collapse') || byId('deck-fit')) return;
+
+        const style = document.createElement('style');
+        style.textContent = `
+        nav.deck-bar.navbar {
+            background:#20252e !important; padding:5px 8px !important;
+            flex:none; border-bottom:1px solid #394150; font:13px -apple-system,sans-serif;
+        }
+        .deck-bar .navbar-brand,.deck-bar .navbar-toggler,.deck-bar #fullscreen_button {display:none!important}
+        .deck-bar .container-fluid,.deck-bar .navbar-collapse,.deck-bar .navbar-nav {
+            display:flex!important; flex-flow:row nowrap!important; align-items:center;
+            gap:6px; padding:0; margin:0; min-width:0;
+        }
+        .deck-bar .navbar-collapse {justify-content:space-between}
+        .deck-bar .nav-link,.deck-bar #connection_button,.deck-bar #deck-fit {
+            font:inherit!important; white-space:nowrap; color:#edf2fa!important;
+            background:#343c49!important; padding:0 10px!important; height:30px;
+            display:inline-flex; align-items:center; gap:5px; border:1px solid #49515d;
+            border-radius:7px; text-decoration:none; box-shadow:none;
+        }
+        .deck-bar .nav-link:hover,.deck-bar #connection_button:hover {background:#475365!important}
+        .deck-bar #deck-fit[aria-pressed=true] {background:#205786!important;border-color:#4084c0}
+        .deck-bar .deck-readonly[aria-pressed=true] {background:#86531c!important;border-color:#de9946}
+        @media(max-width:780px){.deck-bar .deck-readonly {display:none!important}}
+        .deck-bar #status {font-size:12px;max-width:22vw;overflow:hidden;text-overflow:ellipsis}
+        .deck-bar .navbar-nav .dropdown-menu {
+            position:fixed!important; inset:44px auto auto 8px!important; transform:none!important;
+            max-height:calc(100dvh - 52px)!important;overflow:auto;max-width:calc(100vw - 16px);
+            border-radius:10px;font-size:14px;
+        }
+        .deck-bar .navbar-nav #view_menu {left:auto!important;right:8px!important;width:330px}
+        #screen {min-width:0;min-height:0;background:#11151b}
+        @media(max-width:680px){
+            .deck-bar #status {width:9px;height:9px;padding:0;border-radius:50%;font-size:0;flex:none}
+            .deck-bar .navbar-collapse {overflow-x:auto;scrollbar-width:none}
+            .deck-bar .nav-link,.deck-bar #deck-fit,.deck-bar #connection_button {padding:0 7px!important;height:34px}
+        }`;
+        document.head.append(style);
+        nav.classList.add('deck-bar');
+        keys.textContent = 'Keys';
+        view.textContent = 'Display';
+        const fit = document.createElement('button');
+        fit.id = 'deck-fit';
+        fit.type = 'button';
+        fit.title = 'Toggle fit to window and actual size';
+        fit.textContent = 'Fit';
+        list.prepend(fit);
+        const sync = () => fit.setAttribute('aria-pressed',String(resize.value === 'scale'));
+        const setMode = value => {
+            resize.value = value;
+            resize.dispatchEvent(new Event('change',{bubbles:true}));
+            sync();
+        };
+        fit.addEventListener('click',() => {
+            setMode(resize.value === 'scale' ? 'off' : 'scale');
+            screen.querySelector('canvas')?.focus();
+        });
+        resize.addEventListener('change',sync);
+        const readOnly = byId('view_only');
+        if (readOnly) {
+            const toggle = document.createElement('button');
+            toggle.className = 'nav-link deck-readonly';
+            toggle.type = 'button';
+            toggle.textContent = 'View only';
+            const update = () => toggle.setAttribute('aria-pressed',String(readOnly.checked));
+            readOnly.addEventListener('change',update);
+            toggle.addEventListener('click',() => readOnly.click());
+            list.append(toggle);
+            update();
+        }
+        setMode('scale');
+    };
+    // Module scripts initialize noVNC and apply server defaults before DOMContentLoaded.
+    if (document.readyState === 'complete') install();
+    else {
+        window.addEventListener('DOMContentLoaded',install,{once:true});
+        window.addEventListener('load',install,{once:true});
+    }
+})();

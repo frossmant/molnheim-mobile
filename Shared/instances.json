@@ -1,0 +1,7 @@
+[
+ {"id":1,"compute":1,"name":"atlas-web-01","tags":["Production","Web"],"uuid":"64f77e32-22b0-4b79-8174-27c79e94ea7c","is_template":false,"protected":true,"status":1,"memory":4096,"vcpu":2,"arch":"x86_64"},
+ {"id":2,"compute":1,"name":"atlas-db-01","tags":["Production","Database"],"status":1,"memory":16384,"vcpu":8,"arch":"x86_64"},
+ {"id":3,"compute":2,"name":"forge-runner","tags":["Development"],"status":3,"memory":8192,"vcpu":4,"arch":"aarch64"},
+ {"id":4,"compute":2,"name":"sandbox","tags":["Development"],"status":5,"memory":2048,"vcpu":2,"arch":"x86_64"},
+ {"id":5,"compute":2,"name":"ubuntu-base","tags":["Linux"],"status":5,"is_template":true}
+]
