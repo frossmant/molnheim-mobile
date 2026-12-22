@@ -1,6 +1,13 @@
 # Molnheim Mobile
 
-Molnheim Mobile is an iOS app for managing KVM virtual machines. It currently uses the WebVirtCloud API. Integration with [Molnheim](https://github.com/frossmant/molnheim), a fork of WebVirtCloud, is planned.
+Molnheim Mobile is an iOS app for managing KVM virtual machines.
+
+> [!IMPORTANT]
+> **Server prerequisite**
+>
+> To manage live virtual machines with the Molnheim clients, you’ll need a running [Molnheim server](https://github.com/frossmant/molnheim) reachable over HTTPS. The offline demo works without a server.
+
+Molnheim is a fork of WebVirtCloud. The iOS app currently uses the WebVirtCloud API while Molnheim integration is in development.
 
 ## Try the app
 
