@@ -1,9 +1,14 @@
 # Changelog
 
-## Unreleased
+<!-- Future versions use Features, Enhancements, and Bugs as level-three headings. Keep each change to one short bullet. -->
 
-### Added
+## 0.1
 
-- Initial iOS app for browsing KVM virtual machines, controlling power, and opening a console.
-- Web login and API token support for WebVirtCloud servers.
-- Offline demo and Swift client checks that run without a server.
+### Features
+
+- Browse KVM virtual machines on iOS.
+- Control virtual machine power.
+- Open a virtual machine console.
+- Sign in through the web or with an API token.
+- Explore the app with an offline demo.
+- Run Swift client checks offline.
